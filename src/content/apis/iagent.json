@@ -1,0 +1,23 @@
+{
+  "name": "iAgent",
+  "description": "通过 OpenAI Responses 和 Anthropic Messages 接入 Codex 与 Claude Code，支持 CC Switch 配置。按模型、分组和用量计费，登录后可查看进群入口，进群可领 3 元额度。",
+  "url": "https://ai.iagent.dev/",
+  "docsUrl": "https://ai.iagent.dev/docs/api",
+  "models": [
+    "GPT",
+    "Claude"
+  ],
+  "category": "multi-provider",
+  "tags": [
+    "Codex",
+    "Claude Code",
+    "CC Switch"
+  ],
+  "authType": "api-key",
+  "pricing": "pay-as-you-go",
+  "hasFreeQuota": true,
+  "status": "active",
+  "lastVerified": "2026-12-14T18:16:42Z",
+  "addedAt": "2026-12-14T18:16:42Z",
+  "weight": 0
+}
