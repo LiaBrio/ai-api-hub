@@ -166,7 +166,7 @@ const softwareApplicationJsonLd = {
 
             <div class="border-b border-gray-100 pb-5">
               <dt class="text-sm font-medium text-gray-500">免费额度</dt>
-              <dd class="mt-2 font-medium text-gray-900">{data.hasFreeQuota ? '有' : '无'}</dd>
+              <dd class="mt-2 font-medium text-gray-900">{data.hasFreeQuota === undefined ? '未确认' : data.hasFreeQuota ? '有' : '无'}</dd>
             </div>
 
             <div class="border-b border-gray-100 pb-5">

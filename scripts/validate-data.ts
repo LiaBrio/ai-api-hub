@@ -24,7 +24,7 @@ const apiSchema = z.object({
   tags: z.array(z.string()).default([]),
   authType: z.enum(['api-key', 'oauth', 'token', 'free', 'mixed']),
   pricing: z.enum(['free', 'freemium', 'paid', 'pay-as-you-go']).default('freemium'),
-  hasFreeQuota: z.boolean().default(false),
+  hasFreeQuota: z.boolean().optional(),
   status: z.enum(['active', 'maintenance', 'deprecated']).default('active'),
   logo: z.string().optional(),
   lastVerified: z.string().datetime(),

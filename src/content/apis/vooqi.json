@@ -1,0 +1,13 @@
+{
+  "name": "伍六七API（Vooqi）",
+  "description": "伍六七API（Vooqi）提供多模型中转接入，文档列出 OpenAI 兼容接口及 Anthropic Messages；预付按量计费，模型与分组价格见官网。仅核对公开页面与网站可访问性，未实测推理；免费额度未确认。",
+  "url": "https://vooqi.xyz/",
+  "docsUrl": "https://vooqi.xyz/docs/",
+  "category": "multi-provider",
+  "tags": ["OpenAI兼容", "多模型", "按量付费"],
+  "authType": "api-key",
+  "pricing": "pay-as-you-go",
+  "status": "active",
+  "lastVerified": "2026-12-25T08:12:07.631Z",
+  "addedAt": "2026-12-25T08:12:07.631Z"
+}
