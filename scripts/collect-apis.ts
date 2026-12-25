@@ -31,7 +31,7 @@ interface ApiRecord {
   tags: string[];
   authType: AuthType;
   pricing: Pricing;
-  hasFreeQuota: boolean;
+  hasFreeQuota?: boolean;
   status: ApiStatus;
   logo?: string;
   lastVerified: string;
@@ -135,13 +135,13 @@ function normalizeApi(value: unknown, now: string): ApiRecord | null {
     tags: isStringArray(source.tags) ? source.tags : [],
     authType,
     pricing,
-    hasFreeQuota: typeof source.hasFreeQuota === 'boolean' ? source.hasFreeQuota : false,
     status: 'active',
     lastVerified: now,
     addedAt: typeof source.addedAt === 'string' ? source.addedAt : now,
     weight: typeof source.weight === 'number' && Number.isInteger(source.weight) ? source.weight : 0,
   };
 
+  if (typeof source.hasFreeQuota === 'boolean') api.hasFreeQuota = source.hasFreeQuota;
   if (isValidUrl(source.docsUrl)) api.docsUrl = source.docsUrl;
   if (typeof source.logo === 'string') api.logo = source.logo;
   return api;

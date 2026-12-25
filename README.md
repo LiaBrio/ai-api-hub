@@ -122,7 +122,7 @@ pnpm preview
 | tags | string[] | ❌ | 标签列表 |
 | authType | enum | ✅ | 认证方式：api-key / oauth / token / free / mixed |
 | pricing | enum | ❌ | 定价：free / freemium / paid / pay-as-you-go |
-| hasFreeQuota | boolean | ❌ | 是否有免费额度 |
+| hasFreeQuota | boolean | ❌ | 是否有免费额度；未核实时省略，详情页显示“未确认” |
 | status | enum | ❌ | 状态：active / maintenance / deprecated |
 | lastVerified | datetime | ✅ | 最后验证时间（ISO 8601） |
 | addedAt | datetime | ✅ | 收录时间（ISO 8601） |
