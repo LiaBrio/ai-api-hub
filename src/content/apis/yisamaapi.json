@@ -1,0 +1,17 @@
+{
+  "name": "YisamaAPI",
+  "description": "兼容 OpenAI 接口的第三方多模型 API 网关，提供文本、图像与视频模型，按模型和分组按量计费。新用户注册赠送 1 美元站内额度，登录后每日签到也可领取额度。",
+  "url": "https://api.yisama.asia/",
+  "category": "multi-provider",
+  "tags": [
+    "OpenAI 兼容",
+    "注册赠额",
+    "每日签到"
+  ],
+  "authType": "api-key",
+  "pricing": "pay-as-you-go",
+  "hasFreeQuota": true,
+  "status": "active",
+  "lastVerified": "2026-12-10T13:58:51Z",
+  "addedAt": "2026-12-03T00:00:00Z"
+}
