@@ -1,0 +1,21 @@
+{
+  "name": "MixAI",
+  "description": "面向开发者的多模型 API 聚合平台，可查各模型支持的请求格式与分组价格，用 OpenAI 兼容客户端联调 GPT、Claude 和 Gemini。",
+  "url": "https://imixai.xyz/",
+  "models": [
+    "gpt-5.4",
+    "claude-sonnet-4-6",
+    "gemini-3.8-flash"
+  ],
+  "category": "multi-provider",
+  "tags": [
+    "多模型",
+    "OpenAI 兼容",
+    "按量计费"
+  ],
+  "authType": "api-key",
+  "pricing": "pay-as-you-go",
+  "status": "active",
+  "lastVerified": "2026-12-17T09:38:18.291Z",
+  "addedAt": "2026-12-17T09:38:18.291Z"
+}
